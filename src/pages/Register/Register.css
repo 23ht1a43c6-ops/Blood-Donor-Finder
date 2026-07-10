@@ -1,0 +1,39 @@
+.register{
+    width:450px;
+    background:white;
+    margin:40px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.register h2{
+    text-align:center;
+    color:#c62828;
+    margin-bottom:20px;
+}
+
+.register form{
+    display:flex;
+    flex-direction:column;
+}
+
+.register input,
+.register select{
+    padding:12px;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+.register button{
+    padding:12px;
+    background:#c62828;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.register button:hover{
+    background:#b71c1c;
+}
