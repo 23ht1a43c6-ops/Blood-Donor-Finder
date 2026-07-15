@@ -1,56 +1,52 @@
 import "./Register.css";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 function Register() {
+  const navigate = useNavigate();
+
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+
+  const handleRegister = (e) => {
+    e.preventDefault();
+
+    alert("Registration Successful!");
+    navigate("/login");
+  };
+
   return (
-    <div className="register">
-
-      <h2>Donor Registration</h2>
-
-      <form>
+    <div className="register-container">
+      <form className="register-box" onSubmit={handleRegister}>
+        <h2>User Registration</h2>
 
         <input
           type="text"
-          placeholder="Full Name"
+          placeholder="Enter Name"
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          required
         />
 
         <input
           type="email"
-          placeholder="Email"
-        />
-
-        <input
-          type="text"
-          placeholder="Phone Number"
-        />
-
-        <select>
-          <option>Select Blood Group</option>
-          <option>A+</option>
-          <option>A-</option>
-          <option>B+</option>
-          <option>B-</option>
-          <option>AB+</option>
-          <option>AB-</option>
-          <option>O+</option>
-          <option>O-</option>
-        </select>
-
-        <input
-          type="text"
-          placeholder="City"
+          placeholder="Enter Email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          required
         />
 
         <input
           type="password"
-          placeholder="Password"
+          placeholder="Enter Password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          required
         />
 
-        <button>
-          Register
-        </button>
-
+        <button type="submit">Register</button>
       </form>
-
     </div>
   );
 }

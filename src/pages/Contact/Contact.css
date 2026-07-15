@@ -1,0 +1,35 @@
+.contact {
+  padding: 20px;
+}
+
+.contact h1 {
+  color: darkred;
+  margin-bottom: 20px;
+}
+
+.contact-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 350px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.contact-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.contact-card button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-card button:hover {
+  background: darkred;
+}

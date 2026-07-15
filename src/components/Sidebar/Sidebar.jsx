@@ -1,18 +1,17 @@
 import "./Sidebar.css";
+import { Link } from "react-router-dom";
 
 function Sidebar() {
   return (
     <div className="sidebar">
-
       <h3>Menu</h3>
 
       <ul>
-        <li>🏠 Home</li>
-        <li>🩸 Donors</li>
-        <li>📋 Requests</li>
-        <li>📞 Contact</li>
+        <li><Link to="/">🏠 Home</Link></li>
+        <li><Link to="/donors">🩸 Donors</Link></li>
+        <li><Link to="/requests">📋 Requests</Link></li>
+        <li><Link to="/contact">📞 Contact</Link></li>
       </ul>
-
     </div>
   );
 }
